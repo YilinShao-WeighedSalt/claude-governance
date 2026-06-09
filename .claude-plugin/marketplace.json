@@ -1,5 +1,5 @@
 {
-  "name": "claude-governance-marketplace",
+  "name": "claude-governance",
   "owner": { "name": "Yilin Shao" },
   "plugins": [
     {

@@ -36,17 +36,21 @@ whatever project it's installed in, on any machine/OS.
 `~/.claude` is per-machine and does not sync, so install once on each machine you use
 (container AND laptop).
 
-### A. Quick / local (works immediately, no marketplace)
-```bash
-claude --plugin-dir /path/to/claude-governance
-```
-
-### B. Cross-machine via a marketplace (recommended)
+### A. From the local folder — no GitHub needed (persistent)
 This repo is self-marketplacing (`.claude-plugin/marketplace.json` + `plugin.json` at its
-root). Push it to GitHub, then on **each** machine:
+root). Add it as a marketplace by filesystem path, then install:
 ```
-/plugin marketplace add <your-github-url>
-/plugin install claude-governance
+/plugin marketplace add /absolute/path/to/claude-governance
+/plugin install claude-governance@claude-governance
+```
+(`/reload-plugins` to activate in the current session.) For a throwaway one-session test
+instead: `claude --plugin-dir /absolute/path/to/claude-governance`.
+
+### B. Cross-machine via GitHub
+Push this repo to GitHub, then on **each** machine:
+```
+/plugin marketplace add <your-github-org>/<repo>
+/plugin install claude-governance@claude-governance
 ```
 Now it's active in every project on that machine.
 
