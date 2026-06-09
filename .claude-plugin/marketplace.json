@@ -1,0 +1,11 @@
+{
+  "name": "claude-governance-marketplace",
+  "owner": { "name": "Yilin Shao" },
+  "plugins": [
+    {
+      "name": "claude-governance",
+      "source": ".",
+      "description": "Portable multi-agent governance harness (enforcement hooks + role system + setup skill)."
+    }
+  ]
+}

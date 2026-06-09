@@ -1,0 +1,6 @@
+# Runtime role-state (created by spawn_subagent.sh) — not source.
+.harness/
+
+# Python caches
+__pycache__/
+*.py[cod]

@@ -1,0 +1,8 @@
+{
+  "name": "claude-governance",
+  "description": "Multi-agent governance harness for Claude Code: role-scoped write access, governed subagent spawning (Workflow tool disabled), secrets / protected-dir / dangerous-bash denial, a role-scoped build-discipline Stop-gate, and a reproducible pinned-tool gate. Hooks are path-portable (derive the project root from CLAUDE_PROJECT_DIR), so the same plugin governs any project on any machine.",
+  "version": "0.1.0",
+  "author": { "name": "Yilin Shao" },
+  "license": "MIT",
+  "keywords": ["governance", "hooks", "multi-agent", "harness", "enforcement"]
+}
